@@ -11,5 +11,6 @@ FROM read_csv('data/raw/parts.csv', header = true, columns = {
     'source_url': 'VARCHAR',
     'lead_time_weeks': 'INTEGER',
     'country_of_origin': 'VARCHAR',
-    'single_source': 'BOOLEAN'
+    'single_source': 'BOOLEAN',
+    'notes': 'VARCHAR'
 });

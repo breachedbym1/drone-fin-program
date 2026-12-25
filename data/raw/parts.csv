@@ -1,20 +1,20 @@
-part_id,category,part_name,supplier,qty_per_unit,unit_price_usd,price_date,source_url,lead_time_weeks,country_of_origin,single_source
-P01,Airframe,Carbon fiber frame and arms,,1,,,,,,
-P02,Airframe,Landing gear,,1,,,,,,
-P03,Airframe,Propellers,,4,,,,,,
-P04,Propulsion,Brushless motors,,4,,,,,,
-P05,Propulsion,Electronic speed controllers,,4,,,,,,
-P06,Propulsion,Flight battery,,1,,,,,,
-P07,Propulsion,Power distribution board,,1,,,,,,
-P08,Flight,Flight controller,,1,,,,,,
-P09,Flight,GPS and compass module,,1,,,,,,
-P10,Payload,Day/night camera with gimbal,,1,,,,,,
-P11,Compute,Onboard computer,,1,,,,,,
-P12,Comms,Datalink radio (air side),,1,,,,,,
-P13,Comms,Antennas,,2,,,,,,
-P14,Assembly,Wiring harness,,1,,,,,,
-P15,Assembly,Connectors and fasteners,,1,,,,,,
-P16,Assembly,Enclosure and canopy,,1,,,,,,
-P17,Ground support,Battery charger,,,,,,,,
-P18,Ground support,Ground control station,,,,,,,,
-P19,Ground support,Datalink radio (ground side),,,,,,,,
+part_id,category,part_name,supplier,qty_per_unit,unit_price_usd,price_date,source_url,lead_time_weeks,country_of_origin,single_source,notes
+P01,Airframe,Holybro X650 V2 frame kit,Holybro,1,249.00,2026-12-25,https://holybro.com/products/x650-kits,,,FALSE,"Frame only: carbon plates, arms, landing gear. Max takeoff weight 6.3 kg"
+P02,Airframe,Landing gear,Holybro,1,0.00,2026-12-25,https://holybro.com/products/x650-kits,,,FALSE,Included in P01
+P03,Airframe,Holybro 1555 carbon propeller pair (Gemfan),ReadyMadeRC,2,15.98,2026-12-25,https://www.readymaderc.com/products/details/87361-holybro-1555-propeller-pair-1cw-1ccw-x650-spare-parts,,China,FALSE,Priced per pair (1 CW + 1 CCW). 2 pairs = 4 props
+P04,Propulsion,T-Motor MN4014 KV330 motor,T-Motor,4,96.90,2026-12-25,https://store.tmotor.com/product/mn4014-kv330-motor-navigator-type.html,,China,FALSE,Motor Holybro specs for the X650
+P05,Propulsion,Holybro Tekko32 F4 45A ESC,Holybro,4,23.99,2026-12-25,https://holybro.com/products/tekko32-f4-45a-esc,,,FALSE,One ESC per motor. Requires soldering
+P06,Propulsion,Tattu Plus 10000mAh 6S 25C smart battery,Gens Tattu,1,227.99,2026-12-25,https://www.genstattu.com/tattu-plus-22-2v-25c-6s-liPo-battery-10000-mah-with-as150-xt150-plug.html,,,FALSE,"1.52 kg. AS150 plug, needs an adapter to the XT60 power board"
+P07,Propulsion,Holybro power distribution board (XT30 pre-soldered),Holybro,1,8.59,2026-12-25,https://holybro.com/products/power-distribution-board-pdb,,,FALSE,Works with the PM02D power module in P08
+P08,Flight,Holybro Pixhawk 6X standard set (v2A baseboard),RaceDayQuads,1,347.99,2026-12-25,https://www.racedayquads.com/products/holybro-pixhawk-6x-fc-v2a-standard-set-icm-45686,,China,FALSE,Sold out when checked. Baseboard not NDAA compliant per GetFPV
+P09,Flight,Holybro M10 GPS with compass,Holybro,1,43.99,2026-12-25,https://holybro.com/products/m10-gps,,,FALSE,10-pin version with IST8308 compass
+P10,Payload,SIYI ZT6 dual-sensor gimbal camera (4K + 640x512 thermal),UAS Factory,1,2899.00,2026-12-25,https://shop.uasfactory.com/products/siyi-zt6-mini-dual-sensor-thermal-gimbal-camera,,China,TRUE,Largest single cost. Pre-order when checked. Discounted from $2999
+P11,Compute,NVIDIA Jetson Orin Nano Super Developer Kit,NVIDIA,1,399.00,2026-12-25,https://marketplace.nvidia.com/en-us/enterprise/robotics-edge/jetson-orin-nano-super-developer-kit,,,TRUE,Raised from $249 in July 2026. Out of stock at NVIDIA when checked. Dev kit used for the prototype
+P12,Comms,CubePilot Herelink Air Unit V1.1,GetFPV,1,919.99,2026-12-25,https://www.getfpv.com/cubepilot-herelink-hd-air-unit-v1-1.html,,Taiwan,TRUE,"HD video, telemetry and control link, up to 20 km. Out of stock when checked. Not NDAA compliant per GetFPV"
+P13,Comms,Antennas,CubePilot,2,0.00,2026-12-25,https://www.getfpv.com/cubepilot-herelink-hd-air-unit-v1-1.html,,,TRUE,Two Taoglas antennas included with P12
+P14,Assembly,Wiring harness,,1,40.00,,,,,FALSE,Assumption: no single product. Silicone wire and signal cables
+P15,Assembly,Connectors and fasteners,,1,25.00,,,,,FALSE,"Assumption: XT30/XT60 connectors, battery adapter, screws, heat shrink"
+P16,Assembly,Enclosure and canopy,,1,30.00,,,,,FALSE,Assumption: 3D-printed cover for the electronics
+P17,Ground support,ISDT P20 1000W dual-channel charger,ProgressiveRC,,129.99,2026-12-25,https://www.progressiverc.com/products/isdt-p20,,,FALSE,DC input only: needs a separate power supply. Per system
+P18,Ground support,CubePilot Herelink Controller Unit V1.1,RaceDayQuads,,919.99,2026-12-25,https://www.racedayquads.com/products/cubepilot-herelink-controller-unit-v1-1,,China,TRUE,"Handheld ground station: screen, sticks and ground radio. Per system"
+P19,Ground support,Datalink radio (ground side),CubePilot,,0.00,2026-12-25,https://www.racedayquads.com/products/cubepilot-herelink-controller-unit-v1-1,,China,TRUE,Built into P18

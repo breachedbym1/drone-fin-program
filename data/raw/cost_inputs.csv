@@ -1,0 +1,9 @@
+input,unit,low_case,base_case,high_case,basis,source_url,source_date,notes
+assembly_hours,hours,18,24,36,Assumption,,,First drone. Assembly and wiring
+test_hours,hours,12,16,24,Assumption,,,"First drone. Setup, calibration and flight test"
+assembler_wage,usd_per_hour,28.17,31.43,40.10,BLS,"https://data.bls.gov/oesprofile/?year=2025&major_group=510000&occupation=512011&measure=01&areas=INDUSTRY,STATE,MSA",2026-12-25,"Aircraft assemblers (51-2011), May 2025. 25th percentile, median, 75th percentile"
+technician_wage,usd_per_hour,29.62,37.59,46.95,BLS,"https://data.bls.gov/oesprofile/?year=2025&major_group=170000&occupation=173023&measure=01&areas=INDUSTRY,STATE,MSA",2026-12-25,"Electronic engineering technicians (17-3023), May 2025. 25th percentile, median, 75th percentile"
+fringe_rate,pct_of_wages,0.485,0.529,0.616,BLS,https://www.bls.gov/news.release/ecec.t04.htm,2026-12-25,"Benefits divided by wages, September 2026. All production jobs, manufacturing production jobs, aircraft manufacturing"
+overhead_rate,pct_of_labor,0.50,0.80,1.20,Assumption,,,"Factory space, equipment and supervision. Applied to wages plus benefits"
+ga_rate,pct_of_cost,0.08,0.12,0.18,Assumption,,,"General and administrative. Applied to all cost above it"
+drones_per_ground_kit,drones,3,2,1,Assumption,,,Charger and handheld controller shared across drones

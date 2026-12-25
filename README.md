@@ -6,7 +6,7 @@ The company, drone and contract are made up. Prices and rates come from public s
 
 ## The drone
 
-A quadcopter under 20 lb built for perimeter surveillance at military bases. About 40 minutes of flight time, a day/night camera on a gimbal, an onboard computer for autonomous flight, and a datalink to a ground station.
+A quadcopter under 20 lb built for perimeter surveillance at military bases. Roughly 20 to 25 minutes of flight time (estimated), a day/night camera on a gimbal, an onboard computer for autonomous flight, and a datalink to a ground station.
 
 ## The contract
 
